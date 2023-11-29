@@ -3,7 +3,7 @@
 
 # Before you start
 
-The 'Zeiterfassung' needs ***Java 21 or later and a PostgreSQL 15.x or later***
+The _Zeiterfassung_ needs ***Java 21 or later and a PostgreSQL 15.x or later***
 
 <a name="2.0m1"/>
 
