@@ -1,0 +1,19 @@
+##### Inhaltsverzeichnis  
+[2.0 Migration](#2.0m1) 
+
+# Before you start
+
+The 'Zeiterfassung' needs ***Java 21 or later and a PostgreSQL 15.x or later***
+
+<a name="2.0m1"/>
+
+# 2.0.0 Migration
+
+## Deprecation's from Zeiterfassung 1.x
+
+Classes, methods and properties that were deprecated in Zeiterfassung 4.x have been removed in this release. Please ensure that you aren’t calling deprecated apis before upgrading.
+
+## Configuration changes
+
+Change:
+* Remove `zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-two` - please use zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-template` ([#472](https://github.com/urlaubsverwaltung/zeiterfassung/issues/472))
