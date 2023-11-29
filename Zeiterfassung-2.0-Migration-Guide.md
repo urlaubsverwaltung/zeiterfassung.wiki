@@ -11,7 +11,7 @@ The 'Zeiterfassung' needs ***Java 21 or later and a PostgreSQL 15.x or later***
 
 ## Deprecation's from Zeiterfassung 1.x
 
-Classes, methods and properties that were deprecated in Zeiterfassung 4.x have been removed in this release. Please ensure that you aren’t calling deprecated apis before upgrading.
+Classes, methods and properties that were deprecated in Zeiterfassung 1.x have been removed in this release. Please ensure that you aren’t calling deprecated apis before upgrading.
 
 ## Configuration changes
 
