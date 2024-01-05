@@ -1,5 +1,5 @@
 ##### Inhaltsverzeichnis  
-[2.0 Migration](#2.0m1) 
+[2.0.0 Migration](#2.0m1) 
 
 # Before you start
 
