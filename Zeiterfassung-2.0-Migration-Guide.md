@@ -16,4 +16,4 @@ Classes, methods and properties that were deprecated in Zeiterfassung 1.x have b
 ## Configuration changes
 
 Change:
-* Remove `zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-two` - please use zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-template` ([#472](https://github.com/urlaubsverwaltung/zeiterfassung/issues/472))
+* Remove `zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-two` - please use `zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-template` ([#472](https://github.com/urlaubsverwaltung/zeiterfassung/issues/472))
