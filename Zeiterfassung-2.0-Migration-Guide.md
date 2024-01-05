@@ -17,7 +17,7 @@ Classes, methods and properties that were deprecated in Zeiterfassung 1.x have b
 
 Change:
 * Remove `zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-two` - please use `zeiterfassung.tenant.registration.rabbitmq.routing-key-deleted-template` ([#472](https://github.com/urlaubsverwaltung/zeiterfassung/issues/472))
-* Feedback Form is disabled now by default and must be enabled (https://github.com/urlaubsverwaltung/zeiterfassung/pull/499)
+* Feedback Form is disabled now by default and must be enabled ([#499](https://github.com/urlaubsverwaltung/zeiterfassung/pull/499))
   ```yaml
   zeiterfassung:
     feedback:
