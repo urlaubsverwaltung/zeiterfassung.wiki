@@ -25,3 +25,5 @@ Change:
       email:
         to: <email-adress>
   ```
+* Changed `zeiterfassung.security.oidc.claim-mapper: "group"` to `zeiterfassung.security.oidc.claim-mappers.group-claim.enabled: "true"`
+* Changed `zeiterfassung.security.oidc.claim-mapper: "keycloak"` to `zeiterfassung.security.oidc.claim-mappers.resource-access-claim.enabled: "true"`
