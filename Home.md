@@ -1,6 +1,6 @@
 The **Zeiterfassung** is a web application to track your work time.
 
-see our [landingpage](https://urlaubsverwaltung.cloud) for further details.
+see our [landingpage](https://focus-shift.de) for further details.
 
 ## Supported Version
 
