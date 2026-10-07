@@ -10,7 +10,7 @@ See ["Supported Versions"](https://github.com/urlaubsverwaltung/zeiterfassung/bl
 
 ## Help
 
-[Help & Documentation (in German Language)](https://urlaubsverwaltung.cloud/hilfe/#dokumentation)  
+[Help & Documentation (in German Language)](https://focus-shift.de/hilfe/#dokumentation)  
 
 ## Technical Documentation
 
